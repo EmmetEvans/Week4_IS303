@@ -82,6 +82,6 @@ final_ingredients = ingredient_weight(servings_number,ingredients)
 
 #Output
 print(f"\nIt's time to get cooking! Since you want {servings_number * 4} servings, this is how much of each ingredient you'll want: {final_ingredients}\n"
-    f"\nYou should cook your scrumptious marshmallow & cigarette casserolle on {cook_when} by the latest.")
+    f"\nYou should cook and eat your scrumptious marshmallow & cigarette casserolle on {cook_when} by the latest.")
 
 
